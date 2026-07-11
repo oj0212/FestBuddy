@@ -1,0 +1,14 @@
+from,to,minutes
+Main Gate,Clock Tower,2
+Clock Tower,Main Stage,2
+Clock Tower,Student Activity Centre,2
+Main Stage,Fine Arts Gallery,2
+Main Stage,Amphitheatre,3
+Amphitheatre,Auditorium,2
+Auditorium,Open Air Theatre,1
+Auditorium,Lecture Theatre 1,2
+Student Activity Centre,Computer Centre Lab 3,4
+Computer Centre Lab 3,Engineering Block Lawn,2
+Clock Tower,Auditorium,3
+Amphitheatre,Fine Arts Gallery,2
+Main Gate,Student Activity Centre,3
